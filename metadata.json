@@ -1,0 +1,6 @@
+{
+  "name": "ระบบดูลายมือและวันเดือนปีเกิด",
+  "description": "วิเคราะห์ลายมือด้วย AI ร่วมกับคำนวณดวงชะตาตามวันเดือนปีเกิดแบบเจาะลึก",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
